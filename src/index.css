@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-popx-primary: #6c25ff;
+  --color-popx-light: #cbb4ff;
+  --color-popx-gray: #CBCBCB;
+  --color-popx-dark: #1D2226;
+  --color-popx-text-gray: #000000;
+  --color-popx-bg: #F7F8F9;
+  --color-popx-border: #CBCBCB;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--color-popx-bg);
+  color: #1A1A1A;
+}
+
+.popx-input-group {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.popx-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--color-popx-border);
+  border-radius: 6px;
+  background-color: transparent;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.popx-input:focus {
+  border-color: var(--color-popx-primary);
+}
+
+.popx-label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background-color: var(--color-popx-bg);
+  padding: 0 4px;
+  font-size: 0.75rem;
+  color: #6C25FF;
+  font-weight: 500;
+}
+
+.popx-btn {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 6px;
+  font-weight: 500;
+  text-align: center;
+  transition: opacity 0.2s;
+}
+
+.popx-btn:hover {
+  opacity: 0.9;
+}
+
+.popx-btn-primary {
+  background-color: var(--color-popx-primary);
+  color: white;
+}
+
+.popx-btn-secondary {
+  background-color: var(--color-popx-light);
+  color: var(--color-popx-dark);
+}
+
+.popx-btn-disabled {
+  background-color: var(--color-popx-gray);
+  color: white;
+  cursor: not-allowed;
+}
+
+.mobile-container {
+  max-width: 375px; /* standard mobile width */
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: var(--color-popx-bg);
+  position: relative;
+  border-left: 1px solid #e5e7eb;
+  border-right: 1px solid #e5e7eb;
+}
+
