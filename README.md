@@ -5,8 +5,6 @@ This is a frontend qualifier assignment built using React and Tailwind CSS v4. T
 ## Features
 - UI implemented for Welcome, Signin, Signup, and Settings pages.
 - React Router set up for simple client-side navigation.
-- Simple local storage POC to store and retrieve the user's name and email state across the app.
-- Material UI style floating labels built using native HTML fieldsets and pure Tailwind CSS classes.
 
 ## Getting Started
 
